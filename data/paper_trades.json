@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T01:52:54.441776+00:00",
+  "last_updated": "2026-12-01T09:05:08.158293+00:00",
   "notes": "Paper-trade records are simulated learning records only. The agent never executes real trades.",
   "paper_trades": [
     {
@@ -3327,8 +3327,8 @@
       "entry_price": 347.16,
       "status": "open",
       "notes": "Simulated paper record only. No real trade was executed.",
-      "latest_return_pct": 1.68,
-      "last_checked": "2026-11-25"
+      "latest_return_pct": 16.36,
+      "last_checked": "2026-12-01"
     },
     {
       "opened_at": "2026-07-14",
@@ -14667,8 +14667,8 @@
       "entry_price": 358.845,
       "status": "open",
       "notes": "Simulated paper record only. No real trade was executed.",
-      "latest_return_pct": -1.63,
-      "last_checked": "2026-11-25"
+      "latest_return_pct": 12.57,
+      "last_checked": "2026-12-01"
     },
     {
       "opened_at": "2026-11-19",
@@ -15477,6 +15477,62 @@
       "source": "gpt",
       "confidence": 58,
       "entry_price": 114.41,
+      "status": "open",
+      "notes": "Simulated paper record only. No real trade was executed.",
+      "latest_return_pct": 0.0,
+      "last_checked": "2026-12-01"
+    },
+    {
+      "opened_at": "2026-12-01",
+      "signal_id": "a0f424d28dd97342",
+      "ticker": "AMD",
+      "signal_type": "research opportunity",
+      "recommendation_label": "research opportunity",
+      "source": "gpt",
+      "confidence": 58,
+      "entry_price": 427.78,
+      "status": "open",
+      "notes": "Simulated paper record only. No real trade was executed.",
+      "latest_return_pct": 0.0,
+      "last_checked": "2026-12-01"
+    },
+    {
+      "opened_at": "2026-12-01",
+      "signal_id": "54e0763dd42474b5",
+      "ticker": "PANW",
+      "signal_type": "research opportunity",
+      "recommendation_label": "research opportunity",
+      "source": "gpt",
+      "confidence": 65,
+      "entry_price": 403.96,
+      "status": "open",
+      "notes": "Simulated paper record only. No real trade was executed.",
+      "latest_return_pct": 0.0,
+      "last_checked": "2026-12-01"
+    },
+    {
+      "opened_at": "2026-12-01",
+      "signal_id": "1ea85d318e1cbf62",
+      "ticker": "AVGO",
+      "signal_type": "research opportunity",
+      "recommendation_label": "research opportunity",
+      "source": "gpt",
+      "confidence": 58,
+      "entry_price": 324.3,
+      "status": "open",
+      "notes": "Simulated paper record only. No real trade was executed.",
+      "latest_return_pct": 0.0,
+      "last_checked": "2026-12-01"
+    },
+    {
+      "opened_at": "2026-12-01",
+      "signal_id": "288c0043b47c7cd2",
+      "ticker": "TSLA",
+      "signal_type": "research opportunity",
+      "recommendation_label": "research opportunity",
+      "source": "gpt",
+      "confidence": 62,
+      "entry_price": 413.73,
       "status": "open",
       "notes": "Simulated paper record only. No real trade was executed.",
       "latest_return_pct": 0.0,

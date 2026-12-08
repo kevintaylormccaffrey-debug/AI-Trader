@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T01:55:12.062588+00:00",
+  "last_updated": "2026-12-08T06:33:24.994031+00:00",
   "notes": "Paper-trade records are simulated learning records only. The agent never executes real trades.",
   "paper_trades": [
     {
@@ -13001,8 +13001,8 @@
       "entry_price": 1373.7,
       "status": "open",
       "notes": "Simulated paper record only. No real trade was executed.",
-      "latest_return_pct": 1.36,
-      "last_checked": "2026-11-28"
+      "latest_return_pct": 3.99,
+      "last_checked": "2026-12-08"
     },
     {
       "opened_at": "2026-10-29",
@@ -16051,6 +16051,48 @@
       "source": "gpt",
       "confidence": 65,
       "entry_price": 130.87,
+      "status": "open",
+      "notes": "Simulated paper record only. No real trade was executed.",
+      "latest_return_pct": 0.0,
+      "last_checked": "2026-12-08"
+    },
+    {
+      "opened_at": "2026-12-08",
+      "signal_id": "9bde8563331e49bb",
+      "ticker": "MU",
+      "signal_type": "research opportunity",
+      "recommendation_label": "research opportunity",
+      "source": "gpt",
+      "confidence": 58,
+      "entry_price": 678.12,
+      "status": "open",
+      "notes": "Simulated paper record only. No real trade was executed.",
+      "latest_return_pct": 0.0,
+      "last_checked": "2026-12-08"
+    },
+    {
+      "opened_at": "2026-12-08",
+      "signal_id": "ba47016e4aaddb0b",
+      "ticker": "LSCC",
+      "signal_type": "research opportunity",
+      "recommendation_label": "research opportunity",
+      "source": "gpt",
+      "confidence": 70,
+      "entry_price": 139.93,
+      "status": "open",
+      "notes": "Simulated paper record only. No real trade was executed.",
+      "latest_return_pct": 0.0,
+      "last_checked": "2026-12-08"
+    },
+    {
+      "opened_at": "2026-12-08",
+      "signal_id": "6a9ea1c59d7351d5",
+      "ticker": "TSLA",
+      "signal_type": "research opportunity",
+      "recommendation_label": "research opportunity",
+      "source": "gpt",
+      "confidence": 65,
+      "entry_price": 368.12,
       "status": "open",
       "notes": "Simulated paper record only. No real trade was executed.",
       "latest_return_pct": 0.0,

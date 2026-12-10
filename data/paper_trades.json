@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T02:56:49.281130+00:00",
+  "last_updated": "2026-12-10T08:35:28.337826+00:00",
   "notes": "Paper-trade records are simulated learning records only. The agent never executes real trades.",
   "paper_trades": [
     {
@@ -16233,6 +16233,34 @@
       "source": "gpt",
       "confidence": 65,
       "entry_price": 437.85,
+      "status": "open",
+      "notes": "Simulated paper record only. No real trade was executed.",
+      "latest_return_pct": 0.0,
+      "last_checked": "2026-12-10"
+    },
+    {
+      "opened_at": "2026-12-10",
+      "signal_id": "6acc8a6145c6a4e4",
+      "ticker": "MU",
+      "signal_type": "research opportunity",
+      "recommendation_label": "research opportunity",
+      "source": "gpt",
+      "confidence": 60,
+      "entry_price": 739.08,
+      "status": "open",
+      "notes": "Simulated paper record only. No real trade was executed.",
+      "latest_return_pct": 0.0,
+      "last_checked": "2026-12-10"
+    },
+    {
+      "opened_at": "2026-12-10",
+      "signal_id": "237cf6dca5f81703",
+      "ticker": "LSCC",
+      "signal_type": "research opportunity",
+      "recommendation_label": "research opportunity",
+      "source": "gpt",
+      "confidence": 66,
+      "entry_price": 139.43,
       "status": "open",
       "notes": "Simulated paper record only. No real trade was executed.",
       "latest_return_pct": 0.0,

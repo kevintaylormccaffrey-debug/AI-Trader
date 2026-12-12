@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T05:48:22.730484+00:00",
+  "last_updated": "2026-12-12T10:18:40.038161+00:00",
   "notes": "Paper-trade records are simulated learning records only. The agent never executes real trades.",
   "paper_trades": [
     {
@@ -13379,8 +13379,8 @@
       "entry_price": 483.765,
       "status": "open",
       "notes": "Simulated paper record only. No real trade was executed.",
-      "latest_return_pct": -11.36,
-      "last_checked": "2026-12-01"
+      "latest_return_pct": -16.76,
+      "last_checked": "2026-12-12"
     },
     {
       "opened_at": "2026-11-05",
@@ -13421,8 +13421,8 @@
       "entry_price": 482.1,
       "status": "open",
       "notes": "Simulated paper record only. No real trade was executed.",
-      "latest_return_pct": -11.05,
-      "last_checked": "2026-12-01"
+      "latest_return_pct": -16.48,
+      "last_checked": "2026-12-12"
     },
     {
       "opened_at": "2026-11-05",

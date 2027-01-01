@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T00:56:58.129397+00:00",
+  "last_updated": "2027-01-01T19:46:34.474586+00:00",
   "notes": "Paper-trade records are simulated learning records only. The agent never executes real trades.",
   "paper_trades": [
     {
@@ -17913,6 +17913,20 @@
       "source": "rules",
       "confidence": 58,
       "entry_price": 81.63,
+      "status": "open",
+      "notes": "Simulated paper record only. No real trade was executed.",
+      "latest_return_pct": 0.0,
+      "last_checked": "2027-01-01"
+    },
+    {
+      "opened_at": "2027-01-01",
+      "signal_id": "d2889aa26c709a8c",
+      "ticker": "ANET",
+      "signal_type": "research opportunity",
+      "recommendation_label": "research opportunity",
+      "source": "rules",
+      "confidence": 58,
+      "entry_price": 228.02,
       "status": "open",
       "notes": "Simulated paper record only. No real trade was executed.",
       "latest_return_pct": 0.0,
